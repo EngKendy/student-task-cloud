@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-journal
+.env
+.vscode/
+*.pem
+*.key
+*.log
